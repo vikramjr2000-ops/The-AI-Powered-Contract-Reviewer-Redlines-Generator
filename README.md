@@ -1,1 +1,1 @@
-
+The project uses a Python-based contract screening approach combining automated text extraction through pdfplumber with a structured corporate negotiation playbook. The system processes the Master Commercial and Strategic Services Agreement, extracting 23,125 characters across 73 sections to identify potentially high-risk clauses, assess contractual risks, and highlight areas requiring review or negotiation. The analysis is designed to support contract review while maintaining data confidentiality.
